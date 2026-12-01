@@ -1,0 +1,103 @@
+
+.learning-progress-page {
+  padding: 28px;
+}
+
+.learning-progress-header {
+  margin-bottom: 25px;
+}
+
+.learning-progress-header span {
+  color: #7957f5;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.learning-progress-header h1 {
+  margin: 10px 0;
+  color: #17213b;
+}
+
+.learning-progress-header p {
+  color: #8490a5;
+}
+
+.progress-overview,
+.progress-skills-card {
+  background: white;
+  border: 1px solid #e8eaf1;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 22px;
+}
+
+.progress-overview h2 {
+  font-size: 36px;
+  color: #7957f5;
+  margin: 10px 0;
+}
+
+.progress-overview p,
+.progress-overview span {
+  color: #8490a5;
+}
+
+.progress-bar {
+  height: 12px;
+  background: #eeeafc;
+  border-radius: 20px;
+  overflow: hidden;
+  margin-top: 20px;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: #7957f5;
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+
+.progress-skills-card h2 {
+  margin-bottom: 20px;
+}
+
+.progress-skill-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 18px 0;
+  border-bottom: 1px solid #eeeef3;
+}
+
+.progress-skill-row:last-child {
+  border-bottom: none;
+}
+
+.progress-skill-row p {
+  color: #8490a5;
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+.progress-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #7957f5;
+  font-size: 13px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+  .learning-progress-page {
+    padding: 15px;
+  }
+
+  .progress-skill-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

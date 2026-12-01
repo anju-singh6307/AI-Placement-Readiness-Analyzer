@@ -1,0 +1,263 @@
+
+.ai-feedback-page {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.ai-feedback-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 26px;
+  background: #ffffff;
+  border: 1px solid #eceaf3;
+  border-radius: 16px;
+}
+
+.ai-feedback-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #8057ee;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+}
+
+.ai-feedback-header h2 {
+  margin: 12px 0 8px;
+  color: #242033;
+  font-size: 25px;
+}
+
+.ai-feedback-header p {
+  max-width: 650px;
+  margin: 0;
+  color: #777487;
+  line-height: 1.6;
+}
+
+.generate-feedback-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 18px;
+  border: none;
+  border-radius: 9px;
+  background: #8057ee;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.generate-feedback-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.feedback-notice,
+.feedback-error {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px;
+  border-radius: 10px;
+  line-height: 1.5;
+}
+
+.feedback-notice {
+  background: #fff8e8;
+  color: #946200;
+}
+
+.feedback-error {
+  background: #fff0f0;
+  color: #b42318;
+}
+
+.feedback-error button {
+  margin-left: auto;
+  padding: 8px 12px;
+  border: 1px solid #e7b5b5;
+  border-radius: 7px;
+  background: white;
+  color: #b42318;
+  cursor: pointer;
+}
+
+.feedback-loading,
+.feedback-empty {
+  padding: 45px 20px;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid #eceaf3;
+  border-radius: 14px;
+  color: #8057ee;
+}
+
+.feedback-loading h3,
+.feedback-empty h3 {
+  margin: 14px 0 8px;
+  color: #292638;
+}
+
+.feedback-loading p,
+.feedback-empty p {
+  color: #777487;
+}
+
+.feedback-spinner {
+  animation: feedback-spin 1s linear infinite;
+}
+
+@keyframes feedback-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.feedback-score-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px;
+  border-radius: 14px;
+  background: #f2edff;
+  color: #8057ee;
+}
+
+.feedback-score-card span {
+  color: #655b7e;
+  font-weight: 600;
+}
+
+.feedback-score-card h2 {
+  margin: 8px 0;
+  font-size: 34px;
+  color: #6741d9;
+}
+
+.feedback-score-card p {
+  margin: 0;
+  color: #655b7e;
+}
+
+.feedback-panel {
+  padding: 23px;
+  background: #ffffff;
+  border: 1px solid #eceaf3;
+  border-radius: 14px;
+}
+
+.feedback-panel h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 17px;
+  color: #292638;
+  font-size: 18px;
+}
+
+.feedback-panel h3 svg {
+  color: #8057ee;
+  flex-shrink: 0;
+}
+
+.feedback-panel > p {
+  margin: 0;
+  color: #696779;
+  line-height: 1.8;
+}
+
+.feedback-panel ul {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  margin: 0;
+  padding-left: 21px;
+  color: #696779;
+  line-height: 1.7;
+}
+
+.feedback-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.roadmap-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.roadmap-item {
+  padding: 16px;
+  border: 1px solid #eeeaf5;
+  border-radius: 10px;
+  background: #fcfbff;
+}
+
+.roadmap-item-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.roadmap-item-top strong {
+  color: #302b40;
+}
+
+.roadmap-item p {
+  margin: 10px 0 0;
+  color: #777487;
+  line-height: 1.6;
+}
+
+.roadmap-item-top span {
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.priority-high {
+  background: #fff0e8;
+  color: #c45a20;
+}
+
+.priority-medium {
+  background: #fff8df;
+  color: #997000;
+}
+
+.priority-low {
+  background: #eaf7ef;
+  color: #24834a;
+}
+
+@media (max-width: 768px) {
+  .ai-feedback-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .generate-feedback-btn {
+    width: 100%;
+  }
+
+  .feedback-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .roadmap-item-top {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

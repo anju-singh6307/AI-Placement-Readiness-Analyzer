@@ -1,0 +1,82 @@
+
+/* Personalized Learning Roadmap */
+
+.learning-roadmap {
+  margin-top: 22px;
+}
+
+.learning-plan-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 22px;
+}
+
+.learning-plan-item {
+  padding: 20px;
+  border: 1px solid #e8eaf1;
+  border-radius: 10px;
+  background: #fcfcff;
+}
+
+.learning-plan-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.learning-step {
+  color: #7957f5;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.learning-plan-header h3 {
+  margin-top: 7px;
+  font-size: 18px;
+}
+
+.learning-plan-details {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.learning-plan-details strong {
+  font-size: 13px;
+  color: #30394d;
+}
+
+.learning-plan-details p {
+  color: #8490a5;
+  font-size: 13px;
+  line-height: 1.6;
+  margin-top: 8px;
+}
+
+.learning-complete {
+  padding: 25px 0;
+}
+
+.learning-complete h3 {
+  color: #07945d;
+  margin-bottom: 8px;
+}
+
+.learning-complete p {
+  color: #8490a5;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .learning-plan-details {
+    grid-template-columns: 1fr;
+  }
+
+  .learning-plan-header {
+    align-items: flex-start;
+  }
+}

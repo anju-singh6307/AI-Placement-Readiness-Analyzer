@@ -1,0 +1,201 @@
+
+.resume-management-page {
+  padding: 28px;
+  color: #111827;
+}
+
+.resume-management-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.resume-management-header h1 {
+  margin: 0 0 8px;
+  font-size: 26px;
+}
+
+.resume-management-header p {
+  margin: 0;
+  color: #6b7280;
+}
+
+.resume-refresh-button,
+.select-saved-resume-button {
+  border: none;
+  border-radius: 8px;
+  padding: 11px 18px;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.resume-refresh-button:disabled,
+.select-saved-resume-button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.resume-management-summary {
+  margin-bottom: 24px;
+}
+
+.resume-summary-card {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 190px;
+  padding: 18px 22px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.resume-summary-card span {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.resume-summary-card strong {
+  font-size: 26px;
+}
+
+.saved-resumes-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.saved-resume-card {
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.selected-resume-card {
+  border: 2px solid #2563eb;
+}
+
+.saved-resume-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.saved-resume-top h3 {
+  margin: 0 0 7px;
+  font-size: 18px;
+}
+
+.saved-resume-filename {
+  margin: 0;
+  color: #6b7280;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.resume-id-badge {
+  flex-shrink: 0;
+  padding: 5px 9px;
+  border-radius: 6px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.saved-resume-contact {
+  margin: 18px 0;
+  padding: 12px;
+  background: #f9fafb;
+  border-radius: 8px;
+}
+
+.saved-resume-contact p {
+  margin: 6px 0;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.saved-resume-skills h4 {
+  margin: 0 0 10px;
+}
+
+.resume-skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.resume-skill-tags span {
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: #f3f4f6;
+  color: #374151;
+  font-size: 12px;
+}
+
+.resume-skill-tags p {
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.select-saved-resume-button {
+  width: 100%;
+}
+
+.resume-management-message,
+.resume-management-empty,
+.resume-management-error {
+  padding: 24px;
+  margin-top: 20px;
+  border-radius: 10px;
+  background: #f9fafb;
+  color: #374151;
+}
+
+.resume-management-empty {
+  text-align: center;
+}
+
+.resume-management-empty h3 {
+  margin-top: 0;
+}
+
+.resume-management-error {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.resume-management-error button {
+  display: block;
+  margin-top: 12px;
+  padding: 8px 14px;
+  border: 1px solid #b91c1c;
+  border-radius: 6px;
+  background: white;
+  color: #b91c1c;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .resume-management-page {
+    padding: 16px;
+  }
+
+  .resume-management-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .saved-resume-top {
+    flex-direction: column;
+  }
+}
